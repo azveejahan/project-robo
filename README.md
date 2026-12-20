@@ -1,2 +1,2 @@
 # project-robo
-this is my first class
+this is my 1st class
